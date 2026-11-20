@@ -1,6 +1,6 @@
 export const T: Record<string, Record<string, string>> = {
     en: {
-        page_title: "Plant Health AI BY Uttam Tiwari",
+        page_title: "Plant Health AI BY Tanish Jaiswal",
         hero_badge: "AI-Powered ",
         hero_title_1: "Plant Health",
         hero_title_2: "Checking System",
@@ -37,7 +37,7 @@ export const T: Record<string, Record<string, string>> = {
         about_model: "CNN with Hard-Swish & SE blocks, MobileNetV3 architecture, 38 disease classes, 54K+ training images",
     },
     hi: {
-        page_title: "पौधा स्वास्थ्य AI BY Uttam Tiwari",
+        page_title: "पौधा स्वास्थ्य AI BY Tanish Jaiswal",
         hero_badge: "AI-संचालित",
         hero_title_1: "पौधा स्वास्थ्य",
         hero_title_2: "जाँच प्रणाली",
